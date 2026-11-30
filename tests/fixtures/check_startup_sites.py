@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Evan Martine
+# SPDX-License-Identifier: LGPL-3.0-or-later
 """Prove on the supported x86 executable what the Session 16 startup edits rely on.
 
 Run: python tests/fixtures/check_startup_sites.py [<extracted Appx folder>] [--negative]

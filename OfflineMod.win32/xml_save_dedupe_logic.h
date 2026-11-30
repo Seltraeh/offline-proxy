@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file xml_save_dedupe_logic.h
 * @brief The decision behind xml_save_dedupe.cpp, kept free of Windows and the client so tests can drive it.

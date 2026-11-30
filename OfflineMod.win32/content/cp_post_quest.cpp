@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 // Disable obsolete post-quest promotions on the verified Windows client.
 // Both edits take an existing no-prompt branch. No callbacks, rewards,
 // account flags, friendship requests or scene transitions are manufactured.

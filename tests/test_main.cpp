@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file test_main.cpp
 * @brief Content provider tests: pure core, provider semantics against a fake

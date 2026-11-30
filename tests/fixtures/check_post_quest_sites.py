@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Evan Martine
+# SPDX-License-Identifier: LGPL-3.0-or-later
 """Verify the two no-prompt branches against the supported x86 executable.
 
 Run: python tests/fixtures/check_post_quest_sites.py <extracted Appx folder>

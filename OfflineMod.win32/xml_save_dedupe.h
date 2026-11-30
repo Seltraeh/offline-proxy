@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file xml_save_dedupe.h
 * @brief Skip tinyxml2 saves that would rewrite a file with the bytes it already holds.

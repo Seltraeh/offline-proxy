@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Evan Martine
+# SPDX-License-Identifier: LGPL-3.0-or-later
 """Static proof that the summon gate flash patch (OfflineMod.win32/content/cp_gate_flash.cpp)
 can replace the white-overlay trigger of SummonsAnimeScene2::updateEvent by a jump.
 

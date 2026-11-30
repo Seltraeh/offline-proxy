@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2024-2025 Arves100
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file curl_exp.cpp
 * @author Arves100

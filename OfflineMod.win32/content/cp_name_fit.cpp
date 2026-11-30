@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file cp_name_fit.cpp
 * @brief Installs the unit-info title name fit (#22-2) after verifying the client build.

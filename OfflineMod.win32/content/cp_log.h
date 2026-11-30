@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file cp_log.h
 * @brief Content provider diagnostics: %TEMP%\offlinemod_content.log + OutputDebugString.

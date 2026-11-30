@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file cp_provider.h
 * @brief The authoritative content provider: broker index + RAM byte cache.

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file cp_hooks_logic.cpp
 * @brief Hook bodies of the content provider (DLL and tests share them).

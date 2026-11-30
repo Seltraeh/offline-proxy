@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Evan Martine
+# SPDX-License-Identifier: LGPL-3.0-or-later
 """Static proof of the audio reader's file contract, which the provider's RAM files emulate.
 
     python tests/fixtures/check_audio_reader.py [<extracted Appx folder>]

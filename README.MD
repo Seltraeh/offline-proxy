@@ -119,4 +119,17 @@ Once you’ve successfully built the offline proxy and obtained `libcurl.dll`, r
 For specific guidance, consult the Brave Frontier offline mod’s official repository or community forums.
 
 ## License
-This project is licensed under the GNU Affero General Public License (AGPL) 3.0 or later. For more details, see the `LICENSE` file in the repository.
+This project is licensed under the GNU Lesser General Public License (LGPL), version 3 or (at your option) any later version (`LGPL-3.0-or-later`). The LGPL is a set of additional permissions on top of the GNU General Public License, so both texts are included: see [`COPYING.LESSER`](COPYING.LESSER) and [`COPYING`](COPYING).
+
+Earlier versions of this project were released under the GNU Affero General Public License 3.0 or later. It was relicensed to LGPL-3.0-or-later with the permission of its original author, Arves100.
+
+Each source file carries an [SPDX](https://spdx.dev/) header naming its copyright holders and license.
+
+### Third-party components
+| Component | License | Notes |
+| --- | --- | --- |
+| [Microsoft Detours](https://github.com/microsoft/Detours) 4.0.1 | MIT | Bundled in `detours/`; see [`detours/LICENSE.md`](detours/LICENSE.md). |
+| [libcurl](https://curl.se/) | curl (MIT-style) | Fetched by vcpkg and statically linked into the DLL. |
+| [Mbed TLS](https://github.com/Mbed-TLS/mbedtls) | Apache-2.0 OR GPL-2.0-or-later | Pulled in by libcurl's `mbedtls` feature and statically linked into the DLL. |
+
+Because libcurl and Mbed TLS are linked statically, anyone distributing a built `libcurl.dll` must include their license notices alongside it. vcpkg places them in `vcpkg_installed/<triplet>/share/<port>/copyright` inside the build directory.

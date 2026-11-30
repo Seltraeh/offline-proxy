@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file cp_startup_internal.h
 * @brief Startup decisions taken from the broker's coverage report (Session 16); shared

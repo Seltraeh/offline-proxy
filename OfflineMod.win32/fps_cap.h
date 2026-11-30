@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file fps_cap.h
 * @brief Optional frame-rate cap for the Brave Frontier Windows client.

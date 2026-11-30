@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file cp_name_fit_internal.h
 * @brief The name-fit patch's per-site install/restore bookkeeping and the skill popup's vertical fit (DLL and

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Evan Martine
+# SPDX-License-Identifier: LGPL-3.0-or-later
 """Prove which bytes of the game EXE the DLL's own patches change before each component checks its sites.
 
 Run: python tests/fixtures/check_attach_overlap.py [<extracted Appx folder>] [--negative]

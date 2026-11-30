@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file cp_gate_flash.cpp
 * @brief Installs the summon gate flash fix (#24) after verifying the client build.

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file fps_cap.cpp
 * @brief Throttle the cocos2d render loop to FPS_CAP without desync.

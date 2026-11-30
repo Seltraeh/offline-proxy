@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file cp_name_fit_logic.cpp
 * @brief Per-site install/restore with rollback, and the skill popup's vertical fit (DLL and tests share them).

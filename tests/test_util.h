@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file test_util.h
 * @brief Minimal check macros for the content provider tests (no framework dependency).

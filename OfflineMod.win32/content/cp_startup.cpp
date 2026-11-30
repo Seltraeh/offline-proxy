@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file cp_startup.cpp
 * @brief Installs the startup edits (cp_startup_internal.h) after the content provider.

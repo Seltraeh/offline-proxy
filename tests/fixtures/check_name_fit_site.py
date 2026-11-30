@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Evan Martine
+# SPDX-License-Identifier: LGPL-3.0-or-later
 """Prove, from the client binary, what OfflineMod.win32/content/cp_name_fit.cpp's thunk relies on (#22-2).
 
     python tests/fixtures/check_name_fit_site.py [<extracted Appx folder>]

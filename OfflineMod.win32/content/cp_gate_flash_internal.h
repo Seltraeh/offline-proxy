@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file cp_gate_flash_internal.h
 * @brief The gate flash decision and its thunk, shared by the DLL and the tests.

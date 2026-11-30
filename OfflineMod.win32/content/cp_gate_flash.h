@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 /**
 * @file cp_gate_flash.h
 * @brief Summon gate white-screen fix (#24): the reveal flash follows the final gate's opening.

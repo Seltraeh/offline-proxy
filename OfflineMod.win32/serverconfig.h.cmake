@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2025 Arves100
+// SPDX-FileCopyrightText: 2026 Evan Martine
+// SPDX-License-Identifier: LGPL-3.0-or-later
 #pragma once
 
 #define SERVICE_IP "@OFFLINEMOD_IP@"
